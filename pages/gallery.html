@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+
+      table {
+        border-collapse: collapse;
+        width: 80%;
+      }
+
+      td,
+      th {
+        border: 1px solid black;
+        padding: 8px;
+        width: 33.33%;
+      }
+
+      th {
+        background-color: #4c74ff;
+        color: white;
+      }
+    </style>
+  </head>
+  <body
+    style="
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      align-items: center;
+      justify-content: center;
+      background-color: #dce3ff;
+    "
+  >
+    <h1
+      style="
+        padding: 8px;
+        background-color: #4c74ff;
+        color: white;
+        height: 100%;
+        width: 100%;
+        text-align: center;
+      "
+    >
+      GALERI PERMAINAN
+    </h1>
+    <div style="display: flex; flex-direction: column; gap: 8px; border: 1px solid black; border-radius: 4px; background-color: white; width: 80%">
+        <h3 style="text-align: center; padding: 8px;">Game Developer Favorit</h3>
+        <marquee behavior="scroll" direction="left" speed="10" >
+      <img
+        src="https://logos-world.net/wp-content/uploads/2023/02/HoYoverse-Logo.png"
+        alt="Game 1"
+        style="width: auto; height: 80px; margin-right: 8px"
+      />
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      <img
+        src="https://images.squarespace-cdn.com/content/v1/606d4deb4db8c15ea53b3624/c176e609-2480-47a0-ab31-536b0e423e9b/logo2.png"
+        alt="Game 2"
+        style="width: auto; height: 80px; margin-right: 8px; border-radius: 8px"
+      />
+      <img
+        src="https://img.itch.zone/aW1hZ2UyL3VzZXIvMTc0MDE1LzEwMTU1NDMucG5n/original/wROXTQ.png"
+        alt="Game 3"
+        style="width: auto; height: 80px; margin-right: 8px"
+      />
+      &nbsp;&nbsp;
+      <img
+        src="https://upload.wikimedia.org/wikipedia/commons/2/23/MoonStudiosLogo.png"
+        alt="Game 4"
+        style="width: auto; height: 80px; margin-right: 8px"
+      />
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      <img
+        src="https://www.gematsu.com/wp-content/uploads/2021/11/Company-Logo_ThinkingStars.png?w=640"
+        alt="Game 5"
+        style="width: auto; height: 80px; margin-right: 8px"
+      />
+    </marquee>
+    </div>
+    <Table>
+        <thead>
+            <tr>
+                <th colspan="3" style="text-align: center; padding: 12px; font-size: 24px; background-color: #4c74ff; color: white;">Daftar Game Favorit</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+            <td>
+                <img src="https://play-lh.googleusercontent.com/X6TCjPjr0nhZqeBDn8TWB-gavRdDx42_S7xVkJ5SmAHefIFKIl7xPoob-MZXJZG5U4E=w600-h300-pc0xffffff-pd" alt="zzz" style="display: block; margin: auto; object-fit: cover; width: 120px; height: 120px; top: 0;">
+                <br>
+                <h3 style="font-weight: bold; text-align: center;">Zenless Zone Zero</h3>
+            </td>
+            <td>
+                <img src="https://play-lh.googleusercontent.com/lYLOUrAJA5ykKyOT8kyJNvDlCSnXjY3W1BlpW82ZJIo-CqgWCyxHQsUrbB64mRFzvg=w600-h300-pc0xffffff-pd" alt="zzz" style="display: block; margin: auto; object-fit: cover; width: 120px; height: 120px; top: 0;">
+                <br>
+                <h3 style="font-weight: bold; text-align: center;">Honkai Star Rail</h3>
+            </td>
+            <td>
+                <img src="https://images.squarespace-cdn.com/content/v1/606d159a953867291018f801/1617765348210-JRRYZWFA39VIH18YZJKU/cp_thumbs__0001_Life.jpg" alt="zzz" style="display: block; margin: auto; object-fit: cover; width: 120px; height: 120px; top: 0;">
+                <br>
+                <h3 style="font-weight: bold; text-align: center;">Hollow Knight</h3>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/5a344cbd-f1b5-47c1-b639-2e2a5fbd2efe/d921wqp-925f360c-c343-46be-9079-8c223b6daf66.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzVhMzQ0Y2JkLWYxYjUtNDdjMS1iNjM5LTJlMmE1ZmJkMmVmZVwvZDkyMXdxcC05MjVmMzYwYy1jMzQzLTQ2YmUtOTA3OS04YzIyM2I2ZGFmNjYucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.ZkfvLu93wjEnCYSj1N5oRRc77pxWc4vwZ-RhXHRoNxQ" alt="zzz" style="display: block; margin: auto; object-fit: cover; width: 120px; height: 120px; top: 0;">
+                <br>
+                <h3 style="font-weight: bold; text-align: center;">Ori and The Blind Forest</h3>
+            </td>
+            <td>
+                <img src="https://img.tapimg.net/market/images/359133ef14aec89c616101b0d5be8ded.jpg/appicon_m?t=1" alt="zzz" style="display: block; margin: auto; object-fit: cover; width: 120px; height: 120px; top: 0;">
+                <br>
+                <h3 style="font-weight: bold; text-align: center;">Space For The Unbound</h3>
+            </td>
+            <td>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1nFhU9G5X6HyLe54sYBgX33E73NvJUOxepQ&s" alt="zzz" style="width: 100%; display: block; margin: auto; object-fit: cover; width: 120px; height: 120px; top: 0;">
+                <br>
+                <h3 style="font-weight: bold; text-align: center;">ANNO : Mutationem</h3>
+            </td>
+        </tr>
+        </tbody>
+    </Table>
+  </body>
+</html>
